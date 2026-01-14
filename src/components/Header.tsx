@@ -7,6 +7,7 @@ const navLinks = [
   { href: '#education', label: 'Education' },
   { href: '#experience', label: 'Experience' },
   { href: '#skills', label: 'Skills' },
+  { href: '#bioinformatics', label: 'Bioinformatics' },
   { href: '#achievements', label: 'Achievements' },
   { href: '#contact', label: 'Contact' },
 ];
