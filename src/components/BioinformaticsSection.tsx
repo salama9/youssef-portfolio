@@ -3,7 +3,7 @@ import { Database, Code2, FlaskConical, Microscope, BookOpen, Dna, BarChart3, Se
 const educationAndTraining = [
   {
     title: 'University Bioinformatics Coursework',
-    institution: 'October University for Modern Sciences and Arts (MSA)',
+    institution: 'Cairo University',
     focus: 'Fundamentals of bioinformatics, sequence analysis, and computational approaches to biological data interpretation',
   },
   {
