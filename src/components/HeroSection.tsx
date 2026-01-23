@@ -40,9 +40,8 @@ const HeroSection = () => {
               </Button>
               <Button
                 size="lg"
-                variant="outline"
                 asChild
-                className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10"
+                className="bg-accent text-accent-foreground hover:bg-accent/90"
               >
                 <a href="#contact">
                   <Mail className="mr-2 h-5 w-5" />
