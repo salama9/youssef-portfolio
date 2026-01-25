@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import logoImage from '@/assets/logo.png';
 
 const navLinks = [
   { href: '#about', label: 'About' },
@@ -33,8 +34,9 @@ const Header = () => {
     >
       <nav className="section-container py-4">
         <div className="flex items-center justify-between">
-          <a href="#" className="text-xl font-bold text-primary">
-            Youssef W. Salama
+          <a href="#" className="flex items-center gap-2">
+            <img src={logoImage} alt="YWS Logo" className="h-10 w-10" />
+            <span className="text-xl font-bold text-primary">Youssef W. Salama</span>
           </a>
 
           {/* Desktop Navigation */}
